@@ -13391,3 +13391,1006 @@ server closed the connection unexpectedly
 2025-08-26 22:55:21,069 - user_sync - INFO - Found 2 users in location Yogi Bryan
 2025-08-26 22:55:26,777 - user_sync - INFO - Sync completed! Processed 542 users, triggered 0 webhooks for deletions
 2025-08-26 22:55:26,778 - user_sync - INFO - Sync completed with result: {'status': 'success', 'users_processed': 542, 'webhooks_triggered': 0, 'total_locations': 125}
+2025-08-27 02:54:28,183 - user_sync - INFO - Starting Flask application
+2025-08-27 02:54:28,262 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.110:5000
+2025-08-27 02:54:28,263 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-27 02:54:28,265 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 02:54:28,860 - user_sync - INFO - Starting Flask application
+2025-08-27 02:54:28,896 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 02:54:28,904 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 02:55:16,850 - user_sync - INFO - Starting user sync process with direct API
+2025-08-27 02:55:16,850 - werkzeug - INFO - 127.0.0.1 - - [27/Aug/2025 02:55:16] "[35m[1mPOST /sync HTTP/1.1[0m" 202 -
+2025-08-27 02:55:19,317 - user_sync - INFO - Found 506 users in database
+2025-08-27 02:55:19,318 - user_sync - INFO - Fetching all users directly from GHL
+2025-08-27 02:55:20,107 - user_sync - ERROR - Error fetching all users: 401 Client Error: Unauthorized for url: https://services.leadconnectorhq.com/users/search?companyId=XCR8rMo1KbUPhj5KRvJV&limit=700
+2025-08-27 02:55:20,108 - user_sync - INFO - Found 0 users in GHL
+2025-08-27 02:55:20,109 - user_sync - WARNING - User sw@retr.app not found in GHL - marking as deleted
+2025-08-27 02:55:22,637 - user_sync - INFO - Marked user 8rRViM3cjbf8JN5TpfIa as deleted in database
+2025-08-27 02:55:22,639 - user_sync - INFO - Triggering webhook for user: sw@retr.app - Action: user_deleted
+2025-08-27 02:55:24,289 - user_sync - ERROR - Error triggering webhook for sw@retr.app: 403 Client Error: Forbidden for url: https://zapier.com/webintent/edit-zap/278880752
+2025-08-27 02:55:24,291 - user_sync - WARNING - User ghazzi.277@gmail.com not found in GHL - marking as deleted
+2025-08-27 02:55:26,705 - user_sync - INFO - Marked user Pzqwsn2Uhn7f4mVgeRBt as deleted in database
+2025-08-27 02:55:26,707 - user_sync - INFO - Triggering webhook for user: ghazzi.277@gmail.com - Action: user_deleted
+2025-08-27 02:55:28,492 - user_sync - ERROR - Error triggering webhook for ghazzi.277@gmail.com: 403 Client Error: Forbidden for url: https://zapier.com/webintent/edit-zap/278880752
+2025-08-27 02:55:28,496 - user_sync - WARNING - User stanlee@gmail.com not found in GHL - marking as deleted
+2025-08-27 02:55:31,093 - user_sync - INFO - Marked user lTOaCKEDomlpcmROVDhC as deleted in database
+2025-08-27 02:55:31,096 - user_sync - INFO - Triggering webhook for user: stanlee@gmail.com - Action: user_deleted
+2025-08-27 02:55:32,682 - user_sync - ERROR - Error triggering webhook for stanlee@gmail.com: 403 Client Error: Forbidden for url: https://zapier.com/webintent/edit-zap/278880752
+2025-08-27 02:55:32,686 - user_sync - WARNING - User luke@1stpreferredlending.com not found in GHL - marking as deleted
+2025-08-27 02:55:35,098 - user_sync - INFO - Marked user VcU7nzgPMdfFYJbZ9RuX as deleted in database
+2025-08-27 02:55:35,101 - user_sync - INFO - Triggering webhook for user: luke@1stpreferredlending.com - Action: user_deleted
+2025-08-27 02:55:36,690 - user_sync - ERROR - Error triggering webhook for luke@1stpreferredlending.com: 403 Client Error: Forbidden for url: https://zapier.com/webintent/edit-zap/278880752
+2025-08-27 02:55:36,697 - user_sync - WARNING - User rivan@konnectd.io not found in GHL - marking as deleted
+2025-08-27 02:55:39,228 - user_sync - INFO - Marked user 1aRM8eq7wCuJv0M1Y7oi as deleted in database
+2025-08-27 02:55:39,229 - user_sync - INFO - Triggering webhook for user: rivan@konnectd.io - Action: user_deleted
+2025-08-27 02:55:40,933 - user_sync - ERROR - Error triggering webhook for rivan@konnectd.io: 403 Client Error: Forbidden for url: https://zapier.com/webintent/edit-zap/278880752
+2025-08-27 02:55:40,936 - user_sync - WARNING - User andrew@acgmortgage.com not found in GHL - marking as deleted
+2025-08-27 02:55:43,511 - user_sync - INFO - Marked user n2pK9EwvpXVHU6dSqLsQ as deleted in database
+2025-08-27 02:55:43,512 - user_sync - INFO - Triggering webhook for user: andrew@acgmortgage.com - Action: user_deleted
+2025-08-27 02:55:45,635 - user_sync - ERROR - Error triggering webhook for andrew@acgmortgage.com: 403 Client Error: Forbidden for url: https://zapier.com/webintent/edit-zap/278880752
+2025-08-27 02:55:45,638 - user_sync - WARNING - User rikita@acgmortgage.com not found in GHL - marking as deleted
+2025-08-27 02:55:48,043 - user_sync - INFO - Marked user T3N9UIBU37dqLUcCuSWc as deleted in database
+2025-08-27 02:55:48,044 - user_sync - INFO - Triggering webhook for user: rikita@acgmortgage.com - Action: user_deleted
+2025-08-27 02:55:49,621 - user_sync - ERROR - Error triggering webhook for rikita@acgmortgage.com: 403 Client Error: Forbidden for url: https://zapier.com/webintent/edit-zap/278880752
+2025-08-27 02:55:49,623 - user_sync - WARNING - User smorrow@agmloans.com not found in GHL - marking as deleted
+2025-08-27 02:55:52,066 - user_sync - INFO - Marked user u8o92b513SB4x0vptPGD as deleted in database
+2025-08-27 02:55:52,067 - user_sync - INFO - Triggering webhook for user: smorrow@agmloans.com - Action: user_deleted
+2025-08-27 02:55:53,630 - user_sync - ERROR - Error triggering webhook for smorrow@agmloans.com: 403 Client Error: Forbidden for url: https://zapier.com/webintent/edit-zap/278880752
+2025-08-27 02:55:53,634 - user_sync - WARNING - User amber@c2financial.com not found in GHL - marking as deleted
+2025-08-27 02:56:44,809 - user_sync - INFO - Starting Flask application
+2025-08-27 02:56:44,853 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.110:5000
+2025-08-27 02:56:44,854 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-27 02:56:44,856 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 02:56:45,529 - user_sync - INFO - Starting Flask application
+2025-08-27 02:56:45,561 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 02:56:45,570 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 02:56:53,406 - user_sync - INFO - Starting user sync process with direct API
+2025-08-27 02:56:53,407 - werkzeug - INFO - 127.0.0.1 - - [27/Aug/2025 02:56:53] "[35m[1mPOST /sync HTTP/1.1[0m" 202 -
+2025-08-27 02:56:56,004 - user_sync - INFO - Found 506 users in database
+2025-08-27 02:56:56,005 - user_sync - INFO - Fetching all users directly from GHL
+2025-08-27 02:56:57,538 - user_sync - INFO - Successfully fetched 539 users directly from GHL
+2025-08-27 02:56:57,541 - user_sync - INFO - Found 539 users in GHL
+2025-08-27 02:56:57,541 - user_sync - ERROR - Error during user sync: update_user() got an unexpected keyword argument 'role_type'
+2025-08-27 02:56:57,543 - user_sync - INFO - Sync completed with result: {'status': 'error', 'message': "update_user() got an unexpected keyword argument 'role_type'"}
+2025-08-27 02:58:42,575 - user_sync - INFO - Starting Flask application
+2025-08-27 02:58:42,666 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.110:5000
+2025-08-27 02:58:42,668 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-27 02:58:42,672 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 02:58:43,541 - user_sync - INFO - Starting Flask application
+2025-08-27 02:58:43,570 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 02:58:43,577 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 02:58:48,383 - user_sync - INFO - Starting user sync process with direct API
+2025-08-27 02:58:48,383 - werkzeug - INFO - 127.0.0.1 - - [27/Aug/2025 02:58:48] "[35m[1mPOST /sync HTTP/1.1[0m" 202 -
+2025-08-27 02:58:50,925 - user_sync - INFO - Found 506 users in database
+2025-08-27 02:58:50,926 - user_sync - INFO - Fetching all users directly from GHL
+2025-08-27 02:58:52,377 - user_sync - INFO - Successfully fetched 539 users directly from GHL
+2025-08-27 02:58:52,380 - user_sync - INFO - Found 539 users in GHL
+2025-08-27 02:58:52,380 - user_sync - ERROR - Error during user sync: update_user() got an unexpected keyword argument 'role_type'
+2025-08-27 02:58:52,381 - user_sync - INFO - Sync completed with result: {'status': 'error', 'message': "update_user() got an unexpected keyword argument 'role_type'"}
+2025-08-27 03:36:45,496 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\database.py', reloading
+2025-08-27 03:36:45,711 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 03:36:46,661 - user_sync - INFO - Starting Flask application
+2025-08-27 03:36:46,698 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 03:36:46,704 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 03:36:59,420 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\sync_service.py', reloading
+2025-08-27 03:36:59,488 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 03:37:00,178 - user_sync - INFO - Starting Flask application
+2025-08-27 03:37:00,219 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 03:37:00,225 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 03:37:08,915 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\sync_service.py', reloading
+2025-08-27 03:37:09,002 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 03:37:09,898 - user_sync - INFO - Starting Flask application
+2025-08-27 03:37:09,936 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 03:37:09,943 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 03:37:15,323 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\sync_service.py', reloading
+2025-08-27 03:37:15,392 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 03:37:15,979 - user_sync - INFO - Starting Flask application
+2025-08-27 03:37:16,014 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 03:37:16,019 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 03:37:17,230 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\sync_service.py', reloading
+2025-08-27 03:37:17,324 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 03:53:28,866 - user_sync - INFO - Starting Flask application
+2025-08-27 03:53:28,912 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.110:5000
+2025-08-27 03:53:28,913 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-27 03:53:28,917 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 03:53:29,473 - user_sync - INFO - Starting Flask application
+2025-08-27 03:53:29,500 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 03:53:29,506 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 03:53:33,221 - user_sync - INFO - Starting user sync process with direct API
+2025-08-27 03:53:33,222 - werkzeug - INFO - 127.0.0.1 - - [27/Aug/2025 03:53:33] "[35m[1mPOST /sync HTTP/1.1[0m" 202 -
+2025-08-27 03:53:35,896 - user_sync - INFO - Found 506 users in database
+2025-08-27 03:53:35,897 - user_sync - INFO - Fetching all users directly from GHL
+2025-08-27 03:53:37,788 - user_sync - INFO - Successfully fetched 539 users directly from GHL
+2025-08-27 03:53:37,792 - user_sync - INFO - Found 539 users in GHL
+2025-08-27 04:19:12,080 - user_sync - INFO - Sync completed! Processed 539 users, triggered 0 webhooks for deletions
+2025-08-27 04:19:12,081 - user_sync - INFO - Sync completed with result: {'status': 'success', 'users_processed': 539, 'webhooks_triggered': 0}
+2025-08-27 04:49:22,543 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\sync_service.py', reloading
+2025-08-27 04:49:22,927 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 04:49:23,910 - user_sync - INFO - Starting Flask application
+2025-08-27 04:49:23,957 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 04:49:23,969 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 04:49:32,626 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\app.py', reloading
+2025-08-27 04:49:32,720 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 04:49:33,459 - user_sync - INFO - Starting Flask application
+2025-08-27 04:49:33,495 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 04:49:33,502 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 04:50:03,460 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\database.py', reloading
+2025-08-27 04:50:03,672 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 04:50:04,433 - user_sync - INFO - Starting Flask application
+2025-08-27 04:50:04,461 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 04:50:04,466 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 04:50:31,814 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\database.py', reloading
+2025-08-27 04:50:31,875 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 04:50:32,589 - user_sync - INFO - Starting Flask application
+2025-08-27 04:50:32,631 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 04:50:32,638 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 04:50:36,841 - werkzeug - INFO - 127.0.0.1 - - [27/Aug/2025 04:50:36] "[35m[1mPOST /sync HTTP/1.1[0m" 500 -
+2025-08-27 04:51:35,043 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\app.py', reloading
+2025-08-27 04:51:35,285 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 04:51:36,189 - user_sync - INFO - Starting Flask application
+2025-08-27 04:51:36,222 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 04:51:36,229 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 04:51:55,155 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\app.py', reloading
+2025-08-27 04:51:55,225 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 04:51:55,988 - user_sync - INFO - Starting Flask application
+2025-08-27 04:51:56,024 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 04:51:56,028 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 04:51:59,779 - werkzeug - INFO - 127.0.0.1 - - [27/Aug/2025 04:51:59] "[35m[1mPOST /sync HTTP/1.1[0m" 202 -
+2025-08-27 04:52:02,805 - user_sync - INFO - Fetched 539 users from database
+2025-08-27 04:52:02,832 - user_sync - INFO - Fetching all users directly from GHL
+2025-08-27 04:52:04,369 - user_sync - INFO - Successfully fetched 539 users directly from GHL
+2025-08-27 04:52:31,848 - user_sync - INFO - Starting Flask application
+2025-08-27 04:52:31,894 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.110:5000
+2025-08-27 04:52:31,895 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-27 04:52:31,899 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 04:52:32,549 - user_sync - INFO - Starting Flask application
+2025-08-27 04:52:32,579 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 04:52:32,583 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 04:52:34,470 - werkzeug - INFO - 127.0.0.1 - - [27/Aug/2025 04:52:34] "[35m[1mPOST /sync HTTP/1.1[0m" 202 -
+2025-08-27 04:52:37,322 - user_sync - INFO - Fetched 539 users from database
+2025-08-27 04:52:37,331 - user_sync - INFO - Fetching all users directly from GHL
+2025-08-27 04:52:39,176 - user_sync - INFO - Successfully fetched 539 users directly from GHL
+2025-08-27 04:58:38,305 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\sync_service.py', reloading
+2025-08-27 04:58:38,433 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 04:58:39,228 - user_sync - INFO - Starting Flask application
+2025-08-27 04:58:39,267 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 04:58:39,275 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 04:58:43,386 - user_sync - INFO - Starting user sync process with direct API
+2025-08-27 04:58:43,386 - werkzeug - INFO - 127.0.0.1 - - [27/Aug/2025 04:58:43] "[35m[1mPOST /sync HTTP/1.1[0m" 202 -
+2025-08-27 04:58:43,387 - user_sync - INFO - Fetching current users from database...
+2025-08-27 04:58:46,127 - user_sync - INFO - Fetched 539 users from database
+2025-08-27 04:58:46,128 - user_sync - INFO - Found 539 users in database
+2025-08-27 04:58:46,128 - user_sync - INFO - Fetching all users from GHL API...
+2025-08-27 04:58:46,129 - user_sync - INFO - Fetching all users directly from GHL
+2025-08-27 04:58:47,688 - user_sync - INFO - Successfully fetched 539 users directly from GHL
+2025-08-27 04:58:47,690 - user_sync - INFO - Found 539 users in GHL
+2025-08-27 04:58:47,691 - user_sync - INFO - Processing users from GHL...
+2025-08-27 05:01:08,199 - user_sync - INFO - Processed 50 users so far...
+2025-08-27 05:03:27,569 - user_sync - INFO - Processed 100 users so far...
+2025-08-27 05:05:47,248 - user_sync - INFO - Processed 150 users so far...
+2025-08-27 05:08:07,645 - user_sync - INFO - Processed 200 users so far...
+2025-08-27 05:10:28,808 - user_sync - INFO - Processed 250 users so far...
+2025-08-27 05:15:35,121 - user_sync - INFO - Starting Flask application
+2025-08-27 05:15:35,169 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.110:5000
+2025-08-27 05:15:35,170 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-27 05:15:35,174 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 05:15:35,877 - user_sync - INFO - Starting Flask application
+2025-08-27 05:15:35,903 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 05:15:35,913 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 05:15:40,064 - user_sync - INFO - Starting user sync process with direct API
+2025-08-27 05:15:40,065 - werkzeug - INFO - 127.0.0.1 - - [27/Aug/2025 05:15:40] "[35m[1mPOST /sync HTTP/1.1[0m" 202 -
+2025-08-27 05:15:40,065 - user_sync - INFO - Fetching current users from database...
+2025-08-27 05:15:43,002 - user_sync - INFO - Fetched 539 users from database
+2025-08-27 05:15:43,004 - user_sync - INFO - Found 539 users in database
+2025-08-27 05:15:43,006 - user_sync - INFO - Fetching all users from GHL API...
+2025-08-27 05:15:49,769 - user_sync - INFO - Successfully retrieved access token from MongoDB
+2025-08-27 05:15:49,770 - user_sync - INFO - Fetching all users directly from GHL
+2025-08-27 05:15:51,990 - user_sync - INFO - Successfully fetched 539 users directly from GHL
+2025-08-27 05:15:51,992 - user_sync - INFO - Found 539 users in GHL
+2025-08-27 05:15:51,992 - user_sync - INFO - Processing users from GHL...
+2025-08-27 05:18:11,476 - user_sync - INFO - Processed 50 users so far...
+2025-08-27 05:20:31,759 - user_sync - INFO - Processed 100 users so far...
+2025-08-27 05:22:52,072 - user_sync - INFO - Processed 150 users so far...
+2025-08-27 05:25:12,344 - user_sync - INFO - Processed 200 users so far...
+2025-08-27 05:27:31,010 - user_sync - INFO - Processed 250 users so far...
+2025-08-27 05:29:50,533 - user_sync - INFO - Processed 300 users so far...
+2025-08-27 05:32:10,731 - user_sync - INFO - Processed 350 users so far...
+2025-08-27 05:34:31,508 - user_sync - INFO - Processed 400 users so far...
+2025-08-27 05:36:51,366 - user_sync - INFO - Processed 450 users so far...
+2025-08-27 05:39:10,200 - user_sync - INFO - Processed 500 users so far...
+2025-08-27 05:40:58,730 - user_sync - INFO - Checking for deleted users...
+2025-08-27 05:40:58,731 - user_sync - INFO - Sync completed! Summary: {'status': 'success', 'users_processed': 539, 'users_added': 0, 'users_updated': 539, 'webhooks_triggered': 0, 'total_database_users': 539, 'total_ghl_users': 539}
+2025-08-27 05:40:58,732 - user_sync - INFO - Sync process 1756253740 completed with result: {'status': 'success', 'users_processed': 539, 'users_added': 0, 'users_updated': 539, 'webhooks_triggered': 0, 'total_database_users': 539, 'total_ghl_users': 539}
+2025-08-27 05:55:09,718 - user_sync - INFO - Starting user sync process with direct API
+2025-08-27 05:55:09,719 - werkzeug - INFO - 127.0.0.1 - - [27/Aug/2025 05:55:09] "[35m[1mPOST /sync HTTP/1.1[0m" 202 -
+2025-08-27 05:55:09,720 - user_sync - INFO - Fetching current users from database...
+2025-08-27 05:55:12,444 - user_sync - INFO - Fetched 539 users from database
+2025-08-27 05:55:12,446 - user_sync - INFO - Found 539 users in database
+2025-08-27 05:55:12,446 - user_sync - INFO - Fetching all users from GHL API...
+2025-08-27 05:55:18,965 - user_sync - INFO - Successfully retrieved access token from MongoDB
+2025-08-27 05:55:18,966 - user_sync - INFO - Fetching all users directly from GHL
+2025-08-27 05:55:21,475 - user_sync - INFO - Successfully fetched 540 users directly from GHL
+2025-08-27 05:55:21,477 - user_sync - INFO - Found 540 users in GHL
+2025-08-27 05:55:21,478 - user_sync - INFO - Processing users from GHL...
+2025-08-27 05:57:41,369 - user_sync - INFO - Processed 50 users so far...
+2025-08-27 06:00:00,927 - user_sync - INFO - Processed 100 users so far...
+2025-08-27 06:02:21,237 - user_sync - INFO - Processed 150 users so far...
+2025-08-27 06:04:41,952 - user_sync - INFO - Processed 200 users so far...
+2025-08-27 06:07:05,104 - user_sync - INFO - Processed 250 users so far...
+2025-08-27 06:09:26,616 - user_sync - INFO - Processed 300 users so far...
+2025-08-27 06:11:47,100 - user_sync - INFO - Processed 350 users so far...
+2025-08-27 06:14:08,849 - user_sync - INFO - Processed 400 users so far...
+2025-08-27 06:16:31,317 - user_sync - INFO - Processed 450 users so far...
+2025-08-27 06:18:50,585 - user_sync - INFO - Processed 500 users so far...
+2025-08-27 06:20:07,712 - user_sync - INFO - Added new user i200870@nu.edu.pk to database
+2025-08-27 06:20:07,964 - user_sync - INFO - Added new user: i200870@nu.edu.pk
+2025-08-27 06:20:41,188 - user_sync - INFO - Checking for deleted users...
+2025-08-27 06:20:41,189 - user_sync - INFO - Sync completed! Summary: {'status': 'success', 'users_processed': 540, 'users_added': 1, 'users_updated': 539, 'webhooks_triggered': 0, 'total_database_users': 539, 'total_ghl_users': 540}
+2025-08-27 06:20:41,190 - user_sync - INFO - Sync process 1756256109 completed with result: {'status': 'success', 'users_processed': 540, 'users_added': 1, 'users_updated': 539, 'webhooks_triggered': 0, 'total_database_users': 539, 'total_ghl_users': 540}
+2025-08-27 06:47:31,264 - user_sync - INFO - Starting user sync process with direct API
+2025-08-27 06:47:31,265 - werkzeug - INFO - 127.0.0.1 - - [27/Aug/2025 06:47:31] "[35m[1mPOST /sync HTTP/1.1[0m" 202 -
+2025-08-27 06:47:31,266 - user_sync - INFO - Fetching current users from database...
+2025-08-27 06:47:33,986 - user_sync - INFO - Fetched 540 users from database
+2025-08-27 06:47:33,987 - user_sync - INFO - Found 540 users in database
+2025-08-27 06:47:33,987 - user_sync - INFO - Fetching all users from GHL API...
+2025-08-27 06:47:40,640 - user_sync - INFO - Successfully retrieved access token from MongoDB
+2025-08-27 06:47:40,641 - user_sync - INFO - Fetching all users directly from GHL
+2025-08-27 06:47:42,107 - user_sync - INFO - Successfully fetched 539 users directly from GHL
+2025-08-27 06:47:42,110 - user_sync - INFO - Found 539 users in GHL
+2025-08-27 06:47:42,110 - user_sync - INFO - Processing users from GHL...
+2025-08-27 06:50:02,328 - user_sync - INFO - Processed 50 users so far...
+2025-08-27 06:52:20,815 - user_sync - INFO - Processed 100 users so far...
+2025-08-27 06:54:42,773 - user_sync - INFO - Processed 150 users so far...
+2025-08-27 06:57:03,516 - user_sync - INFO - Processed 200 users so far...
+2025-08-27 06:59:23,126 - user_sync - INFO - Processed 250 users so far...
+2025-08-27 07:01:42,081 - user_sync - INFO - Processed 300 users so far...
+2025-08-27 07:04:02,387 - user_sync - INFO - Processed 350 users so far...
+2025-08-27 07:06:22,944 - user_sync - INFO - Processed 400 users so far...
+2025-08-27 07:08:43,732 - user_sync - INFO - Processed 450 users so far...
+2025-08-27 07:11:03,678 - user_sync - INFO - Processed 500 users so far...
+2025-08-27 07:12:51,345 - user_sync - INFO - Checking for deleted users...
+2025-08-27 07:12:51,347 - user_sync - WARNING - User i200870@nu.edu.pk not found in GHL - marking as deleted
+2025-08-27 07:12:53,884 - user_sync - WARNING - Marked user i200870@nu.edu.pk as deleted in database
+2025-08-27 07:12:53,889 - user_sync - INFO - Triggering webhook for user: i200870@nu.edu.pk - Action: user_deleted
+2025-08-27 07:12:55,582 - user_sync - ERROR - Error triggering webhook for i200870@nu.edu.pk: 403 Client Error: Forbidden for url: https://zapier.com/webintent/edit-zap/278880752
+2025-08-27 07:12:55,585 - user_sync - INFO - Sync completed! Summary: {'status': 'success', 'users_processed': 539, 'users_added': 0, 'users_updated': 539, 'webhooks_triggered': 1, 'total_database_users': 540, 'total_ghl_users': 539}
+2025-08-27 07:12:55,595 - user_sync - INFO - Sync process 1756259251 completed with result: {'status': 'success', 'users_processed': 539, 'users_added': 0, 'users_updated': 539, 'webhooks_triggered': 1, 'total_database_users': 540, 'total_ghl_users': 539}
+2025-08-27 08:50:23,177 - user_sync - INFO - Starting Flask application
+2025-08-27 08:50:23,247 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.110:5000
+2025-08-27 08:50:23,248 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-27 08:50:23,252 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 08:50:24,089 - user_sync - INFO - Starting Flask application
+2025-08-27 08:50:24,115 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 08:50:24,124 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 08:52:00,403 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\ghl_api.py', reloading
+2025-08-27 08:52:00,553 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 08:52:02,211 - user_sync - INFO - Starting Flask application
+2025-08-27 08:52:02,246 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 08:52:02,253 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 08:52:06,628 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\ghl_api.py', reloading
+2025-08-27 08:52:06,750 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 08:52:07,447 - user_sync - INFO - Starting Flask application
+2025-08-27 08:52:07,472 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 08:52:07,477 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 09:09:41,528 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\mongo_service.py', reloading
+2025-08-27 09:09:41,829 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 09:09:43,396 - user_sync - INFO - Starting Flask application
+2025-08-27 09:09:43,483 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 09:09:43,505 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 09:10:11,702 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\ghl_api.py', reloading
+2025-08-27 09:10:11,803 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 09:10:13,325 - user_sync - INFO - Starting Flask application
+2025-08-27 09:10:13,372 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 09:10:13,378 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 09:10:22,049 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\sync_service.py', reloading
+2025-08-27 09:10:22,181 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 09:10:23,741 - user_sync - INFO - Starting Flask application
+2025-08-27 09:10:23,779 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 09:10:23,789 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 09:10:50,643 - user_sync - INFO - Starting Flask application
+2025-08-27 09:10:50,688 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.110:5000
+2025-08-27 09:10:50,689 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-27 09:10:50,692 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 09:10:51,465 - user_sync - INFO - Starting Flask application
+2025-08-27 09:10:51,490 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 09:10:51,496 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 09:11:37,318 - user_sync - INFO - Starting Flask application
+2025-08-27 09:11:37,460 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.110:5000
+2025-08-27 09:11:37,463 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-27 09:11:37,475 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 09:11:38,812 - user_sync - INFO - Starting Flask application
+2025-08-27 09:11:38,845 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 09:11:38,853 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 09:11:40,265 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\ghl_api.py', reloading
+2025-08-27 09:11:40,701 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 09:11:44,496 - user_sync - INFO - Starting Flask application
+2025-08-27 09:11:44,577 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 09:11:44,592 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 09:11:50,342 - user_sync - INFO - Starting Flask application
+2025-08-27 09:11:50,389 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.110:5000
+2025-08-27 09:11:50,389 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-27 09:11:50,392 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 09:11:51,635 - user_sync - INFO - Starting Flask application
+2025-08-27 09:11:51,686 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 09:11:51,702 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 09:12:18,081 - user_sync - INFO - Starting user sync process with direct API
+2025-08-27 09:12:18,082 - werkzeug - INFO - 127.0.0.1 - - [27/Aug/2025 09:12:18] "[35m[1mPOST /sync HTTP/1.1[0m" 202 -
+2025-08-27 09:12:18,082 - user_sync - INFO - Fetching current users from database...
+2025-08-27 09:12:20,932 - user_sync - INFO - Fetched 539 users from database
+2025-08-27 09:12:20,932 - user_sync - INFO - Found 539 users in database
+2025-08-27 09:12:20,933 - user_sync - INFO - Fetching all users from GHL API...
+2025-08-27 09:12:28,095 - user_sync - INFO - Successfully retrieved access token from MongoDB
+2025-08-27 09:12:28,096 - user_sync - INFO - Fetching all users directly from GHL
+2025-08-27 09:12:29,586 - user_sync - INFO - Successfully fetched 540 users directly from GHL
+2025-08-27 09:12:29,589 - user_sync - INFO - Found 540 users in GHL
+2025-08-27 09:12:29,589 - user_sync - INFO - Processing users from GHL...
+2025-08-27 09:12:38,835 - user_sync - INFO - Starting Flask application
+2025-08-27 09:12:38,877 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.110:5000
+2025-08-27 09:12:38,877 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-27 09:12:38,880 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 09:12:39,620 - user_sync - INFO - Starting Flask application
+2025-08-27 09:12:39,648 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 09:12:39,654 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 09:33:22,625 - user_sync - INFO - Starting user sync process with direct API
+2025-08-27 09:33:22,626 - werkzeug - INFO - 127.0.0.1 - - [27/Aug/2025 09:33:22] "[35m[1mPOST /sync HTTP/1.1[0m" 202 -
+2025-08-27 09:33:22,626 - user_sync - INFO - Fetching current users from database...
+2025-08-27 09:33:25,342 - user_sync - INFO - Fetched 539 users from database
+2025-08-27 09:33:25,343 - user_sync - INFO - Found 539 users in database
+2025-08-27 09:33:25,343 - user_sync - INFO - Fetching all users from GHL API...
+2025-08-27 09:33:32,062 - user_sync - INFO - Successfully retrieved access token from MongoDB
+2025-08-27 09:33:32,062 - user_sync - INFO - Fetching all users directly from GHL
+2025-08-27 09:33:34,585 - user_sync - INFO - Successfully fetched 540 users directly from GHL
+2025-08-27 09:33:34,587 - user_sync - INFO - Found 540 users in GHL
+2025-08-27 09:33:34,587 - user_sync - INFO - Processing users from GHL...
+2025-08-27 09:34:11,984 - user_sync - ERROR - Database connection error: connection to server at "18.223.142.26", port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2025-08-27 09:35:05,843 - user_sync - INFO - Starting Flask application
+2025-08-27 09:35:05,916 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.110:5000
+2025-08-27 09:35:05,917 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-27 09:35:05,920 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 09:35:07,078 - user_sync - INFO - Starting Flask application
+2025-08-27 09:35:07,115 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 09:35:07,120 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 09:35:10,779 - user_sync - INFO - Starting user sync process with direct API
+2025-08-27 09:35:10,780 - werkzeug - INFO - 127.0.0.1 - - [27/Aug/2025 09:35:10] "[35m[1mPOST /sync HTTP/1.1[0m" 202 -
+2025-08-27 09:35:10,780 - user_sync - INFO - Fetching current users from database...
+2025-08-27 09:35:13,662 - user_sync - INFO - Fetched 539 users from database
+2025-08-27 09:35:13,663 - user_sync - INFO - Found 539 users in database
+2025-08-27 09:35:13,663 - user_sync - INFO - Fetching all users from GHL API...
+2025-08-27 09:35:20,515 - user_sync - INFO - Successfully retrieved access token from MongoDB
+2025-08-27 09:35:20,516 - user_sync - INFO - Fetching all users directly from GHL
+2025-08-27 09:35:21,974 - user_sync - INFO - Successfully fetched 540 users directly from GHL
+2025-08-27 09:35:21,976 - user_sync - INFO - Found 540 users in GHL
+2025-08-27 09:35:21,977 - user_sync - INFO - Processing users from GHL...
+2025-08-27 09:37:41,891 - user_sync - INFO - Processed 50 users so far...
+2025-08-27 09:40:03,259 - user_sync - INFO - Processed 100 users so far...
+2025-08-27 09:42:22,340 - user_sync - INFO - Processed 150 users so far...
+2025-08-27 09:44:44,162 - user_sync - INFO - Processed 200 users so far...
+2025-08-27 09:47:03,373 - user_sync - INFO - Processed 250 users so far...
+2025-08-27 09:49:23,372 - user_sync - INFO - Processed 300 users so far...
+2025-08-27 09:51:42,831 - user_sync - INFO - Processed 350 users so far...
+2025-08-27 09:54:04,377 - user_sync - INFO - Processed 400 users so far...
+2025-08-27 09:56:26,200 - user_sync - INFO - Processed 450 users so far...
+2025-08-27 09:58:45,663 - user_sync - INFO - Processed 500 users so far...
+2025-08-27 10:00:04,471 - user_sync - INFO - Added new user i200870@nu.edu.pk to database
+2025-08-27 10:00:04,736 - user_sync - INFO - Added new user: i200870@nu.edu.pk
+2025-08-27 10:00:38,050 - user_sync - INFO - Checking for deleted users...
+2025-08-27 10:00:38,051 - user_sync - INFO - Sync completed! Summary: {'status': 'success', 'users_processed': 540, 'users_added': 1, 'users_updated': 539, 'webhooks_triggered': 0, 'total_database_users': 539, 'total_ghl_users': 540}
+2025-08-27 10:00:38,056 - user_sync - INFO - Sync process 1756269310 completed with result: {'status': 'success', 'users_processed': 540, 'users_added': 1, 'users_updated': 539, 'webhooks_triggered': 0, 'total_database_users': 539, 'total_ghl_users': 540}
+2025-08-27 10:15:52,512 - user_sync - INFO - Starting user sync process with direct API
+2025-08-27 10:15:52,537 - user_sync - INFO - Fetching current users from database...
+2025-08-27 10:15:52,542 - werkzeug - INFO - 127.0.0.1 - - [27/Aug/2025 10:15:52] "[35m[1mPOST /sync HTTP/1.1[0m" 202 -
+2025-08-27 10:15:55,328 - user_sync - INFO - Fetched 540 users from database
+2025-08-27 10:15:55,365 - user_sync - INFO - Found 540 users in database
+2025-08-27 10:15:55,392 - user_sync - INFO - Fetching all users from GHL API...
+2025-08-27 10:15:55,406 - user_sync - INFO - Fetching all users directly from GHL
+2025-08-27 10:15:56,939 - user_sync - WARNING - Token might be expired, trying to refresh...
+2025-08-27 10:15:56,943 - user_sync - INFO - Found 0 users in GHL
+2025-08-27 10:15:56,943 - user_sync - INFO - Processing users from GHL...
+2025-08-27 10:15:56,944 - user_sync - INFO - Checking for deleted users...
+2025-08-27 10:15:56,944 - user_sync - WARNING - User kamila@markitech.ca not found in GHL - marking as deleted
+2025-08-27 10:15:59,892 - user_sync - WARNING - Marked user kamila@markitech.ca as deleted in database
+2025-08-27 10:15:59,994 - user_sync - ERROR - Error during user sync: 'email'
+2025-08-27 10:16:00,011 - user_sync - INFO - Sync process 1756271752 completed with result: {'status': 'error', 'message': "'email'"}
+2025-08-27 10:28:17,860 - user_sync - INFO - Starting user sync process with direct API
+2025-08-27 10:28:17,861 - werkzeug - INFO - 127.0.0.1 - - [27/Aug/2025 10:28:17] "[35m[1mPOST /sync HTTP/1.1[0m" 202 -
+2025-08-27 10:28:17,861 - user_sync - INFO - Fetching current users from database...
+2025-08-27 10:28:20,623 - user_sync - INFO - Fetched 540 users from database
+2025-08-27 10:28:20,623 - user_sync - INFO - Found 540 users in database
+2025-08-27 10:28:20,624 - user_sync - INFO - Fetching all users from GHL API...
+2025-08-27 10:28:20,624 - user_sync - INFO - Fetching all users directly from GHL
+2025-08-27 10:28:21,414 - user_sync - WARNING - Token might be expired, trying to refresh...
+2025-08-27 10:28:21,416 - user_sync - INFO - Found 0 users in GHL
+2025-08-27 10:28:21,416 - user_sync - INFO - Processing users from GHL...
+2025-08-27 10:28:21,417 - user_sync - INFO - Checking for deleted users...
+2025-08-27 10:28:21,417 - user_sync - WARNING - User kmcraft77@gmail.com not found in GHL - marking as deleted
+2025-08-27 10:28:23,868 - user_sync - WARNING - Marked user kmcraft77@gmail.com as deleted in database
+2025-08-27 10:28:23,868 - user_sync - ERROR - Error during user sync: 'email'
+2025-08-27 10:28:23,869 - user_sync - INFO - Sync process 1756272497 completed with result: {'status': 'error', 'message': "'email'"}
+2025-08-27 10:29:01,998 - user_sync - INFO - Starting user sync process with direct API
+2025-08-27 10:29:01,999 - werkzeug - INFO - 127.0.0.1 - - [27/Aug/2025 10:29:01] "[35m[1mPOST /sync HTTP/1.1[0m" 202 -
+2025-08-27 10:29:01,999 - user_sync - INFO - Fetching current users from database...
+2025-08-27 10:29:04,701 - user_sync - INFO - Fetched 540 users from database
+2025-08-27 10:29:04,703 - user_sync - INFO - Found 540 users in database
+2025-08-27 10:29:04,704 - user_sync - INFO - Fetching all users from GHL API...
+2025-08-27 10:29:04,705 - user_sync - INFO - Fetching all users directly from GHL
+2025-08-27 10:29:05,451 - user_sync - WARNING - Token might be expired, trying to refresh...
+2025-08-27 10:29:05,454 - user_sync - INFO - Found 0 users in GHL
+2025-08-27 10:29:05,454 - user_sync - INFO - Processing users from GHL...
+2025-08-27 10:29:05,455 - user_sync - INFO - Checking for deleted users...
+2025-08-27 10:29:05,455 - user_sync - WARNING - User kaylas@americanstairparts.com not found in GHL - marking as deleted
+2025-08-27 10:29:08,149 - user_sync - WARNING - Marked user kaylas@americanstairparts.com as deleted in database
+2025-08-27 10:29:08,150 - user_sync - ERROR - Error during user sync: 'email'
+2025-08-27 10:29:08,151 - user_sync - INFO - Sync process 1756272541 completed with result: {'status': 'error', 'message': "'email'"}
+2025-08-27 10:29:56,994 - user_sync - INFO - Starting user sync process with direct API
+2025-08-27 10:29:56,994 - werkzeug - INFO - 127.0.0.1 - - [27/Aug/2025 10:29:56] "[35m[1mPOST /sync HTTP/1.1[0m" 202 -
+2025-08-27 10:29:56,994 - user_sync - INFO - Fetching current users from database...
+2025-08-27 10:29:59,749 - user_sync - INFO - Fetched 540 users from database
+2025-08-27 10:29:59,750 - user_sync - INFO - Found 540 users in database
+2025-08-27 10:29:59,750 - user_sync - INFO - Fetching all users from GHL API...
+2025-08-27 10:29:59,750 - user_sync - INFO - Fetching all users directly from GHL
+2025-08-27 10:30:00,501 - user_sync - WARNING - Token might be expired, trying to refresh...
+2025-08-27 10:30:00,508 - user_sync - INFO - Found 0 users in GHL
+2025-08-27 10:30:00,510 - user_sync - INFO - Processing users from GHL...
+2025-08-27 10:30:00,512 - user_sync - INFO - Checking for deleted users...
+2025-08-27 10:30:00,514 - user_sync - WARNING - User luke@1stpreferredlending.com not found in GHL - marking as deleted
+2025-08-27 10:30:02,914 - user_sync - WARNING - Marked user luke@1stpreferredlending.com as deleted in database
+2025-08-27 10:30:02,915 - user_sync - ERROR - Error during user sync: 'email'
+2025-08-27 10:30:02,916 - user_sync - INFO - Sync process 1756272596 completed with result: {'status': 'error', 'message': "'email'"}
+2025-08-27 10:33:02,486 - user_sync - INFO - Starting user sync process with direct API
+2025-08-27 10:33:02,486 - werkzeug - INFO - 127.0.0.1 - - [27/Aug/2025 10:33:02] "[35m[1mPOST /sync HTTP/1.1[0m" 202 -
+2025-08-27 10:33:02,486 - user_sync - INFO - Fetching current users from database...
+2025-08-27 10:33:05,280 - user_sync - INFO - Fetched 540 users from database
+2025-08-27 10:33:05,281 - user_sync - INFO - Found 540 users in database
+2025-08-27 10:33:05,282 - user_sync - INFO - Fetching all users from GHL API...
+2025-08-27 10:33:05,282 - user_sync - INFO - Fetching all users directly from GHL
+2025-08-27 10:33:06,535 - user_sync - WARNING - Token might be expired, trying to refresh...
+2025-08-27 10:33:06,538 - user_sync - INFO - Found 0 users in GHL
+2025-08-27 10:33:06,539 - user_sync - INFO - Processing users from GHL...
+2025-08-27 10:33:06,539 - user_sync - INFO - Checking for deleted users...
+2025-08-27 10:33:06,540 - user_sync - WARNING - User sw@retr.app not found in GHL - marking as deleted
+2025-08-27 10:33:08,963 - user_sync - WARNING - Marked user sw@retr.app as deleted in database
+2025-08-27 10:33:08,964 - user_sync - ERROR - Error during user sync: 'email'
+2025-08-27 10:33:08,964 - user_sync - INFO - Sync process 1756272782 completed with result: {'status': 'error', 'message': "'email'"}
+2025-08-27 10:35:05,207 - user_sync - INFO - Starting user sync process with direct API
+2025-08-27 10:35:05,208 - werkzeug - INFO - 127.0.0.1 - - [27/Aug/2025 10:35:05] "[35m[1mPOST /sync HTTP/1.1[0m" 202 -
+2025-08-27 10:35:05,208 - user_sync - INFO - Fetching current users from database...
+2025-08-27 10:35:08,017 - user_sync - INFO - Fetched 540 users from database
+2025-08-27 10:35:08,018 - user_sync - INFO - Found 540 users in database
+2025-08-27 10:35:08,018 - user_sync - INFO - Fetching all users from GHL API...
+2025-08-27 10:35:08,018 - user_sync - INFO - Fetching all users directly from GHL
+2025-08-27 10:35:08,760 - user_sync - WARNING - Token might be expired, trying to refresh...
+2025-08-27 10:35:08,766 - user_sync - INFO - Found 0 users in GHL
+2025-08-27 10:35:08,767 - user_sync - INFO - Processing users from GHL...
+2025-08-27 10:35:08,768 - user_sync - INFO - Checking for deleted users...
+2025-08-27 10:35:08,769 - user_sync - WARNING - User rikita@acgmortgage.com not found in GHL - marking as deleted
+2025-08-27 10:35:11,375 - user_sync - WARNING - Marked user rikita@acgmortgage.com as deleted in database
+2025-08-27 10:35:11,377 - user_sync - ERROR - Error during user sync: 'email'
+2025-08-27 10:35:11,379 - user_sync - INFO - Sync process 1756272905 completed with result: {'status': 'error', 'message': "'email'"}
+2025-08-27 10:37:13,342 - user_sync - INFO - Starting Flask application
+2025-08-27 10:37:13,397 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.110:5000
+2025-08-27 10:37:13,398 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-27 10:37:13,402 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 10:37:14,223 - user_sync - INFO - Starting Flask application
+2025-08-27 10:37:14,250 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 10:37:14,257 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 10:37:21,520 - user_sync - INFO - Starting user sync process with direct API
+2025-08-27 10:37:21,521 - werkzeug - INFO - 127.0.0.1 - - [27/Aug/2025 10:37:21] "[35m[1mPOST /sync HTTP/1.1[0m" 202 -
+2025-08-27 10:37:21,521 - user_sync - INFO - Fetching current users from database...
+2025-08-27 10:37:24,229 - user_sync - INFO - Fetched 540 users from database
+2025-08-27 10:37:24,229 - user_sync - INFO - Found 540 users in database
+2025-08-27 10:37:24,230 - user_sync - INFO - Fetching all users from GHL API...
+2025-08-27 10:37:30,991 - user_sync - INFO - Successfully retrieved access token from MongoDB
+2025-08-27 10:37:30,992 - user_sync - INFO - Fetching all users directly from GHL
+2025-08-27 10:37:32,777 - user_sync - INFO - Successfully fetched 539 users directly from GHL
+2025-08-27 10:37:32,780 - user_sync - INFO - Found 539 users in GHL
+2025-08-27 10:37:32,780 - user_sync - INFO - Processing users from GHL...
+2025-08-27 10:38:22,402 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\run_sync.py', reloading
+2025-08-27 10:38:22,542 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 10:38:23,955 - user_sync - INFO - Starting Flask application
+2025-08-27 10:38:23,989 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 10:38:23,997 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 10:38:31,643 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\run_sync.py', reloading
+2025-08-27 10:38:31,749 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 10:38:32,526 - user_sync - INFO - Starting Flask application
+2025-08-27 10:38:32,549 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 10:38:32,554 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 10:39:54,141 - user_sync - INFO - Starting Flask application
+2025-08-27 10:39:54,179 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.110:5000
+2025-08-27 10:39:54,179 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-27 10:39:54,182 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 10:39:54,896 - user_sync - INFO - Starting Flask application
+2025-08-27 10:39:54,919 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 10:39:54,923 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 10:39:58,098 - user_sync - INFO - Starting user sync process with direct API
+2025-08-27 10:39:58,099 - werkzeug - INFO - 127.0.0.1 - - [27/Aug/2025 10:39:58] "[35m[1mPOST /sync HTTP/1.1[0m" 202 -
+2025-08-27 10:39:58,099 - user_sync - INFO - Fetching current users from database...
+2025-08-27 10:40:00,762 - user_sync - INFO - Fetched 540 users from database
+2025-08-27 10:40:00,763 - user_sync - INFO - Found 540 users in database
+2025-08-27 10:40:00,763 - user_sync - INFO - Fetching all users from GHL API...
+2025-08-27 10:40:07,697 - user_sync - INFO - Successfully retrieved access token from MongoDB
+2025-08-27 10:40:07,698 - user_sync - INFO - Fetching all users directly from GHL
+2025-08-27 10:40:09,143 - user_sync - INFO - Successfully fetched 539 users directly from GHL
+2025-08-27 10:40:09,145 - user_sync - INFO - Found 539 users in GHL
+2025-08-27 10:40:09,145 - user_sync - INFO - Processing users from GHL...
+2025-08-27 10:42:31,735 - user_sync - INFO - Processed 50 users so far...
+2025-08-27 10:44:55,169 - user_sync - INFO - Processed 100 users so far...
+2025-08-27 10:47:17,918 - user_sync - INFO - Processed 150 users so far...
+2025-08-27 10:49:40,868 - user_sync - INFO - Processed 200 users so far...
+2025-08-27 10:52:03,070 - user_sync - INFO - Processed 250 users so far...
+2025-08-27 10:54:23,532 - user_sync - INFO - Processed 300 users so far...
+2025-08-27 10:56:45,615 - user_sync - INFO - Processed 350 users so far...
+2025-08-27 10:59:07,572 - user_sync - INFO - Processed 400 users so far...
+2025-08-27 11:01:29,536 - user_sync - INFO - Processed 450 users so far...
+2025-08-27 11:03:56,565 - user_sync - INFO - Processed 500 users so far...
+2025-08-27 11:05:48,438 - user_sync - INFO - Checking for deleted users...
+2025-08-27 11:05:48,439 - user_sync - WARNING - User i200870@nu.edu.pk not found in GHL - marking as deleted
+2025-08-27 11:05:51,033 - user_sync - WARNING - Marked user i200870@nu.edu.pk as deleted in database
+2025-08-27 11:05:51,035 - user_sync - ERROR - Error during user sync: 'email'
+2025-08-27 11:05:51,042 - user_sync - INFO - Sync process 1756273198 completed with result: {'status': 'error', 'message': "'email'"}
+2025-08-27 11:15:41,181 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\mongo_service.py', reloading
+2025-08-27 11:15:41,767 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 11:16:18,604 - user_sync - INFO - Starting Flask application
+2025-08-27 11:16:18,674 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.110:5000
+2025-08-27 11:16:18,675 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-27 11:16:18,677 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 11:16:19,403 - user_sync - INFO - Starting Flask application
+2025-08-27 11:16:19,428 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 11:16:19,434 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 11:16:22,574 - user_sync - INFO - Starting user sync process with direct API
+2025-08-27 11:16:22,575 - werkzeug - INFO - 127.0.0.1 - - [27/Aug/2025 11:16:22] "[35m[1mPOST /sync HTTP/1.1[0m" 202 -
+2025-08-27 11:16:22,575 - user_sync - INFO - Fetching current users from database...
+2025-08-27 11:16:25,422 - user_sync - INFO - Fetched 540 users from database
+2025-08-27 11:16:25,423 - user_sync - INFO - Found 540 users in database
+2025-08-27 11:16:25,423 - user_sync - INFO - Fetching all users from GHL API...
+2025-08-27 11:16:32,219 - user_sync - INFO - Successfully retrieved access token from MongoDB
+2025-08-27 11:16:32,220 - user_sync - INFO - Fetching all users directly from GHL
+2025-08-27 11:16:33,695 - user_sync - INFO - Successfully fetched 539 users directly from GHL
+2025-08-27 11:16:33,701 - user_sync - INFO - Found 539 users in GHL
+2025-08-27 11:16:33,706 - user_sync - INFO - Processing users from GHL...
+2025-08-27 11:18:55,387 - user_sync - INFO - Processed 50 users so far...
+2025-08-27 11:21:15,877 - user_sync - INFO - Processed 100 users so far...
+2025-08-27 11:23:35,809 - user_sync - INFO - Processed 150 users so far...
+2025-08-27 11:25:58,424 - user_sync - INFO - Processed 200 users so far...
+2025-08-27 11:28:20,045 - user_sync - INFO - Processed 250 users so far...
+2025-08-27 11:30:39,801 - user_sync - INFO - Processed 300 users so far...
+2025-08-27 11:33:01,298 - user_sync - INFO - Processed 350 users so far...
+2025-08-27 11:35:20,642 - user_sync - INFO - Processed 400 users so far...
+2025-08-27 11:37:42,130 - user_sync - INFO - Processed 450 users so far...
+2025-08-27 11:40:03,026 - user_sync - INFO - Processed 500 users so far...
+2025-08-27 11:41:52,368 - user_sync - INFO - Checking for deleted users...
+2025-08-27 11:41:52,380 - user_sync - WARNING - User i200870@nu.edu.pk not found in GHL - marking as deleted
+2025-08-27 11:41:54,871 - user_sync - WARNING - Marked user i200870@nu.edu.pk as deleted in database
+2025-08-27 11:41:54,879 - user_sync - INFO - Triggering webhook for user: i200870@nu.edu.pk
+2025-08-27 11:41:56,737 - user_sync - INFO - Webhook successfully triggered for user: i200870@nu.edu.pk
+2025-08-27 11:41:56,744 - user_sync - INFO - Sync completed! Summary: {'status': 'success', 'users_processed': 539, 'webhooks_triggered': 1, 'total_database_users': 540, 'total_ghl_users': 539}
+2025-08-27 11:41:56,760 - user_sync - INFO - Sync process 1756275382 completed with result: {'status': 'success', 'users_processed': 539, 'webhooks_triggered': 1, 'total_database_users': 540, 'total_ghl_users': 539}
+2025-08-27 18:12:04,484 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\sync_service.py', reloading
+2025-08-27 18:12:05,041 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 18:12:06,296 - user_sync - INFO - Starting Flask application
+2025-08-27 18:12:06,339 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 18:12:06,348 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 18:15:00,195 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\sync_service.py', reloading
+2025-08-27 18:15:00,338 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 18:15:02,838 - user_sync - INFO - Starting Flask application
+2025-08-27 18:15:02,874 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 18:15:02,878 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 18:15:42,497 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\sync_service.py', reloading
+2025-08-27 18:15:42,630 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 18:15:43,357 - user_sync - INFO - Starting Flask application
+2025-08-27 18:15:43,380 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 18:15:43,384 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 18:15:48,825 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\sync_service.py', reloading
+2025-08-27 18:15:48,986 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 18:15:50,202 - user_sync - INFO - Starting Flask application
+2025-08-27 18:15:50,237 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 18:15:50,247 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 18:15:53,900 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\sync_service.py', reloading
+2025-08-27 18:15:54,000 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 18:15:55,004 - user_sync - INFO - Starting Flask application
+2025-08-27 18:15:55,042 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 18:15:55,049 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 18:19:17,620 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\sync_service.py', reloading
+2025-08-27 18:19:17,808 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 18:19:19,394 - user_sync - INFO - Starting Flask application
+2025-08-27 18:19:19,473 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 18:19:19,488 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 18:19:20,790 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\sync_service.py', reloading
+2025-08-27 18:19:20,906 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 18:19:21,858 - user_sync - INFO - Starting Flask application
+2025-08-27 18:19:21,918 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 18:19:21,932 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 18:19:23,176 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\sync_service.py', reloading
+2025-08-27 18:19:23,465 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 18:19:24,357 - user_sync - INFO - Starting Flask application
+2025-08-27 18:19:24,385 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 18:19:24,391 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 18:19:51,893 - user_sync - INFO - Starting Flask application
+2025-08-27 18:19:51,949 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.110:5000
+2025-08-27 18:19:51,949 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-27 18:19:51,952 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 18:19:52,680 - user_sync - INFO - Starting Flask application
+2025-08-27 18:19:52,701 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 18:19:52,706 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 18:19:56,496 - user_sync - INFO - Starting user sync process with direct API
+2025-08-27 18:19:56,496 - werkzeug - INFO - 127.0.0.1 - - [27/Aug/2025 18:19:56] "[35m[1mPOST /sync HTTP/1.1[0m" 202 -
+2025-08-27 18:19:56,497 - user_sync - INFO - Fetching current users from database...
+2025-08-27 18:19:59,232 - user_sync - INFO - Fetched 540 users from database
+2025-08-27 18:19:59,233 - user_sync - INFO - Found 540 users in database
+2025-08-27 18:19:59,234 - user_sync - INFO - Fetching all users from GHL API...
+2025-08-27 18:20:06,198 - user_sync - INFO - Successfully retrieved access token from MongoDB
+2025-08-27 18:20:06,199 - user_sync - INFO - Fetching all users directly from GHL
+2025-08-27 18:20:07,674 - user_sync - INFO - Successfully fetched 539 users directly from GHL
+2025-08-27 18:20:07,676 - user_sync - INFO - Found 539 users in GHL
+2025-08-27 18:20:07,676 - user_sync - INFO - Processing users from GHL...
+2025-08-27 18:22:26,085 - user_sync - INFO - Processed 50 users so far...
+2025-08-27 18:24:45,981 - user_sync - INFO - Processed 100 users so far...
+2025-08-27 18:27:07,288 - user_sync - INFO - Processed 150 users so far...
+2025-08-27 18:29:28,865 - user_sync - INFO - Processed 200 users so far...
+2025-08-27 18:31:52,302 - user_sync - INFO - Processed 250 users so far...
+2025-08-27 18:34:11,135 - user_sync - INFO - Processed 300 users so far...
+2025-08-27 18:36:30,176 - user_sync - INFO - Processed 350 users so far...
+2025-08-27 18:38:50,649 - user_sync - INFO - Processed 400 users so far...
+2025-08-27 18:41:14,077 - user_sync - INFO - Processed 450 users so far...
+2025-08-27 18:41:41,672 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\sync_service.py', reloading
+2025-08-27 18:41:42,034 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 18:41:43,536 - user_sync - INFO - Starting Flask application
+2025-08-27 18:41:43,574 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 18:41:43,582 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 18:41:44,781 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\sync_service.py', reloading
+2025-08-27 18:41:44,944 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 18:41:45,963 - user_sync - INFO - Starting Flask application
+2025-08-27 18:41:45,983 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 18:41:45,988 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 18:42:25,734 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\sync_service.py', reloading
+2025-08-27 18:42:25,814 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 18:42:26,530 - user_sync - INFO - Starting Flask application
+2025-08-27 18:42:26,555 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 18:42:26,560 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 18:42:31,787 - user_sync - INFO - Starting user sync process with direct API
+2025-08-27 18:42:31,787 - werkzeug - INFO - 127.0.0.1 - - [27/Aug/2025 18:42:31] "[35m[1mPOST /sync HTTP/1.1[0m" 202 -
+2025-08-27 18:42:31,787 - user_sync - INFO - Fetching current users from database...
+2025-08-27 18:42:34,473 - user_sync - INFO - Fetched 540 users from database
+2025-08-27 18:42:34,474 - user_sync - INFO - Found 540 users in database
+2025-08-27 18:42:34,474 - user_sync - INFO - Fetching all users from GHL API...
+2025-08-27 18:42:41,429 - user_sync - INFO - Successfully retrieved access token from MongoDB
+2025-08-27 18:42:41,430 - user_sync - INFO - Fetching all users directly from GHL
+2025-08-27 18:42:43,412 - user_sync - INFO - Successfully fetched 539 users directly from GHL
+2025-08-27 18:42:43,414 - user_sync - INFO - Found 539 users in GHL
+2025-08-27 18:42:43,414 - user_sync - INFO - Processing users from GHL...
+2025-08-27 18:45:01,605 - user_sync - INFO - Processed 50 users so far...
+2025-08-27 18:47:21,250 - user_sync - INFO - Processed 100 users so far...
+2025-08-27 18:49:40,112 - user_sync - INFO - Processed 150 users so far...
+2025-08-27 18:51:59,241 - user_sync - INFO - Processed 200 users so far...
+2025-08-27 18:54:19,907 - user_sync - INFO - Processed 250 users so far...
+2025-08-27 18:56:39,263 - user_sync - INFO - Processed 300 users so far...
+2025-08-27 18:58:57,848 - user_sync - INFO - Processed 350 users so far...
+2025-08-27 19:01:16,709 - user_sync - INFO - Processed 400 users so far...
+2025-08-27 19:03:36,061 - user_sync - INFO - Processed 450 users so far...
+2025-08-27 19:05:56,063 - user_sync - INFO - Processed 500 users so far...
+2025-08-27 19:07:45,173 - user_sync - INFO - Checking for deleted users...
+2025-08-27 19:07:45,177 - user_sync - WARNING - User i200870@nu.edu.pk not found in GHL - marking as deleted
+2025-08-27 19:07:47,855 - user_sync - WARNING - Marked user i200870@nu.edu.pk as deleted in database
+2025-08-27 19:07:47,857 - user_sync - WARNING - no location id found
+2025-08-27 19:07:47,857 - user_sync - INFO - Subaccount name: Unknown Subaccounts, no location id found
+2025-08-27 19:07:47,863 - user_sync - INFO - Triggering webhook for user: i200870@nu.edu.pk
+2025-08-27 19:07:48,961 - user_sync - INFO - Webhook successfully triggered for user: i200870@nu.edu.pk
+2025-08-27 19:07:48,983 - user_sync - INFO - Sync completed! Summary: {'status': 'success', 'users_processed': 539, 'webhooks_triggered': 1, 'total_database_users': 540, 'total_ghl_users': 539}
+2025-08-27 19:07:48,998 - user_sync - INFO - Sync process 1756302151 completed with result: {'status': 'success', 'users_processed': 539, 'webhooks_triggered': 1, 'total_database_users': 540, 'total_ghl_users': 539}
+2025-08-27 19:10:43,200 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\sync_service.py', reloading
+2025-08-27 19:10:43,661 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 19:10:44,935 - user_sync - INFO - Starting Flask application
+2025-08-27 19:10:44,987 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 19:10:44,999 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 19:10:47,405 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\sync_service.py', reloading
+2025-08-27 19:10:47,588 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 19:10:48,591 - user_sync - INFO - Starting Flask application
+2025-08-27 19:10:48,619 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 19:10:48,626 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 19:10:57,576 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\sync_service.py', reloading
+2025-08-27 19:10:57,694 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 19:10:58,544 - user_sync - INFO - Starting Flask application
+2025-08-27 19:10:58,588 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 19:10:58,595 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 19:12:12,117 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\database.py', reloading
+2025-08-27 19:12:12,275 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 19:12:14,554 - user_sync - INFO - Starting Flask application
+2025-08-27 19:12:14,597 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 19:12:14,602 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 19:13:06,247 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\database.py', reloading
+2025-08-27 19:13:06,463 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 19:13:09,406 - user_sync - INFO - Starting Flask application
+2025-08-27 19:13:09,442 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 19:13:09,448 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 19:13:24,517 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\database.py', reloading
+2025-08-27 19:13:24,632 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 19:13:27,189 - user_sync - INFO - Starting Flask application
+2025-08-27 19:13:27,220 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 19:13:27,224 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 19:13:34,878 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\database.py', reloading
+2025-08-27 19:13:34,972 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 19:13:37,407 - user_sync - INFO - Starting Flask application
+2025-08-27 19:13:37,491 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 19:13:37,505 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 19:14:21,693 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\database.py', reloading
+2025-08-27 19:14:22,105 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 19:14:24,754 - user_sync - INFO - Starting Flask application
+2025-08-27 19:14:24,827 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 19:14:24,836 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 19:14:43,813 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\database.py', reloading
+2025-08-27 19:14:44,015 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 19:14:48,377 - user_sync - INFO - Starting Flask application
+2025-08-27 19:14:48,436 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 19:14:48,443 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 19:14:49,619 - user_sync - INFO - Starting user sync process with direct API
+2025-08-27 19:14:49,620 - werkzeug - INFO - 127.0.0.1 - - [27/Aug/2025 19:14:49] "[35m[1mPOST /sync HTTP/1.1[0m" 202 -
+2025-08-27 19:14:49,620 - user_sync - INFO - Fetching current users from database...
+2025-08-27 19:14:50,607 - user_sync - INFO - Fetched 540 users from database
+2025-08-27 19:14:50,610 - user_sync - INFO - Found 540 users in database
+2025-08-27 19:14:50,611 - user_sync - INFO - Fetching all users from GHL API...
+2025-08-27 19:15:00,782 - user_sync - INFO - Starting Flask application
+2025-08-27 19:15:00,834 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.110:5000
+2025-08-27 19:15:00,835 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-27 19:15:00,841 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 19:15:04,589 - user_sync - INFO - Starting Flask application
+2025-08-27 19:15:04,616 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 19:15:04,626 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 19:15:04,706 - user_sync - INFO - Starting user sync process with direct API
+2025-08-27 19:15:04,706 - werkzeug - INFO - 127.0.0.1 - - [27/Aug/2025 19:15:04] "[35m[1mPOST /sync HTTP/1.1[0m" 202 -
+2025-08-27 19:15:04,707 - user_sync - INFO - Fetching current users from database...
+2025-08-27 19:15:05,720 - user_sync - INFO - Fetched 540 users from database
+2025-08-27 19:15:05,722 - user_sync - INFO - Found 540 users in database
+2025-08-27 19:15:05,723 - user_sync - INFO - Fetching all users from GHL API...
+2025-08-27 19:15:12,492 - user_sync - INFO - Successfully retrieved access token from MongoDB
+2025-08-27 19:15:12,492 - user_sync - INFO - Fetching all users directly from GHL
+2025-08-27 19:15:14,248 - user_sync - INFO - Successfully fetched 539 users directly from GHL
+2025-08-27 19:15:14,250 - user_sync - INFO - Found 539 users in GHL
+2025-08-27 19:15:14,251 - user_sync - INFO - Processing users from GHL...
+2025-08-27 19:16:09,589 - user_sync - INFO - Processed 50 users so far...
+2025-08-27 19:17:01,362 - user_sync - INFO - Processed 100 users so far...
+2025-08-27 19:17:52,787 - user_sync - INFO - Processed 150 users so far...
+2025-08-27 19:18:44,129 - user_sync - INFO - Processed 200 users so far...
+2025-08-27 19:19:35,128 - user_sync - INFO - Processed 250 users so far...
+2025-08-27 19:20:25,561 - user_sync - INFO - Processed 300 users so far...
+2025-08-27 19:21:16,821 - user_sync - INFO - Processed 350 users so far...
+2025-08-27 19:22:08,207 - user_sync - INFO - Processed 400 users so far...
+2025-08-27 19:22:58,888 - user_sync - INFO - Processed 450 users so far...
+2025-08-27 19:23:53,200 - user_sync - INFO - Processed 500 users so far...
+2025-08-27 19:24:32,978 - user_sync - INFO - Checking for deleted users...
+2025-08-27 19:24:32,982 - user_sync - WARNING - User i200870@nu.edu.pk not found in GHL - marking as deleted
+2025-08-27 19:24:33,745 - user_sync - WARNING - Marked user i200870@nu.edu.pk as deleted in database
+2025-08-27 19:24:33,748 - user_sync - ERROR - Error during user sync: 'dict' object is not callable
+2025-08-27 19:24:33,750 - user_sync - INFO - Sync process 1756304104 completed with result: {'status': 'error', 'message': "'dict' object is not callable"}
+2025-08-27 19:29:26,551 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\database.py', reloading
+2025-08-27 19:29:26,971 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 19:29:30,122 - user_sync - INFO - Starting Flask application
+2025-08-27 19:29:30,177 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 19:29:30,188 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 19:49:40,488 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\sync_service.py', reloading
+2025-08-27 19:49:40,678 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 19:51:14,697 - user_sync - INFO - Starting Flask application
+2025-08-27 19:51:14,764 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.110:5000
+2025-08-27 19:51:14,765 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-27 19:51:14,769 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 19:51:17,215 - user_sync - INFO - Starting Flask application
+2025-08-27 19:51:17,244 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 19:51:17,253 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 19:54:46,372 - user_sync - INFO - Starting user sync process with direct API
+2025-08-27 19:54:46,373 - werkzeug - INFO - 127.0.0.1 - - [27/Aug/2025 19:54:46] "[35m[1mPOST /sync HTTP/1.1[0m" 202 -
+2025-08-27 19:54:46,373 - user_sync - INFO - Fetching current users from database...
+2025-08-27 19:54:47,839 - user_sync - INFO - Fetched 540 users from database with locations
+2025-08-27 19:54:47,840 - user_sync - INFO - Found 540 users in database
+2025-08-27 19:54:47,840 - user_sync - INFO - Fetching all users from GHL API...
+2025-08-27 19:54:54,926 - user_sync - INFO - Successfully retrieved access token from MongoDB
+2025-08-27 19:54:54,927 - user_sync - INFO - Fetching all users directly from GHL
+2025-08-27 19:55:01,350 - user_sync - INFO - Successfully fetched 539 users directly from GHL
+2025-08-27 19:55:01,353 - user_sync - INFO - Found 539 users in GHL
+2025-08-27 19:55:01,354 - user_sync - INFO - Processing users from GHL...
+2025-08-27 19:55:54,349 - user_sync - INFO - Processed 50 users so far...
+2025-08-27 19:56:44,895 - user_sync - INFO - Processed 100 users so far...
+2025-08-27 19:57:35,850 - user_sync - INFO - Processed 150 users so far...
+2025-08-27 19:58:26,405 - user_sync - INFO - Processed 200 users so far...
+2025-08-27 19:59:16,997 - user_sync - INFO - Processed 250 users so far...
+2025-08-27 20:00:07,638 - user_sync - INFO - Processed 300 users so far...
+2025-08-27 20:00:58,391 - user_sync - INFO - Processed 350 users so far...
+2025-08-27 20:01:49,640 - user_sync - INFO - Processed 400 users so far...
+2025-08-27 20:02:40,639 - user_sync - INFO - Processed 450 users so far...
+2025-08-27 20:03:31,183 - user_sync - INFO - Processed 500 users so far...
+2025-08-27 20:04:10,711 - user_sync - INFO - Checking for deleted users...
+2025-08-27 20:04:10,713 - user_sync - INFO - Sync completed! Summary: {'status': 'success', 'users_processed': 539, 'webhooks_triggered': 0, 'total_database_users': 540, 'total_ghl_users': 539}
+2025-08-27 20:04:10,715 - user_sync - INFO - Sync process 1756306486 completed with result: {'status': 'success', 'users_processed': 539, 'webhooks_triggered': 0, 'total_database_users': 540, 'total_ghl_users': 539}
+2025-08-27 20:16:31,915 - user_sync - INFO - Starting user sync process with direct API
+2025-08-27 20:16:31,916 - werkzeug - INFO - 127.0.0.1 - - [27/Aug/2025 20:16:31] "[35m[1mPOST /sync HTTP/1.1[0m" 202 -
+2025-08-27 20:16:31,916 - user_sync - INFO - Fetching current users from database...
+2025-08-27 20:16:37,854 - user_sync - INFO - Fetched 540 users from database with locations
+2025-08-27 20:16:37,857 - user_sync - INFO - Found 540 users in database
+2025-08-27 20:16:37,858 - user_sync - INFO - Fetching all users from GHL API...
+2025-08-27 20:16:45,626 - user_sync - INFO - Successfully retrieved access token from MongoDB
+2025-08-27 20:16:45,627 - user_sync - INFO - Fetching all users directly from GHL
+2025-08-27 20:16:47,841 - user_sync - INFO - Successfully fetched 539 users directly from GHL
+2025-08-27 20:16:47,842 - user_sync - INFO - Found 539 users in GHL
+2025-08-27 20:16:47,843 - user_sync - INFO - Processing users from GHL...
+2025-08-27 20:17:42,367 - user_sync - INFO - Processed 50 users so far...
+2025-08-27 20:18:34,247 - user_sync - INFO - Processed 100 users so far...
+2025-08-27 20:19:25,586 - user_sync - INFO - Processed 150 users so far...
+2025-08-27 20:20:16,488 - user_sync - INFO - Processed 200 users so far...
+2025-08-27 20:21:08,393 - user_sync - INFO - Processed 250 users so far...
+2025-08-27 20:21:59,272 - user_sync - INFO - Processed 300 users so far...
+2025-08-27 20:22:50,286 - user_sync - INFO - Processed 350 users so far...
+2025-08-27 20:23:42,581 - user_sync - INFO - Processed 400 users so far...
+2025-08-27 20:24:33,803 - user_sync - INFO - Processed 450 users so far...
+2025-08-27 20:25:24,379 - user_sync - INFO - Processed 500 users so far...
+2025-08-27 20:26:05,050 - user_sync - INFO - Checking for deleted users...
+2025-08-27 20:26:05,051 - user_sync - WARNING - User i200870@nu.edu.pk not found in GHL - marking as deleted
+2025-08-27 20:26:05,806 - user_sync - WARNING - Marked user i200870@nu.edu.pk as deleted in database
+2025-08-27 20:26:12,470 - user_sync - INFO - Successfully retrieved access token from MongoDB
+2025-08-27 20:26:12,470 - user_sync - INFO - Fetching location details for ID: CWWHglksQdwc75IHsRlw
+2025-08-27 20:26:13,430 - user_sync - INFO - Successfully fetched location details: *Test Account* Business USA [Proto Group]
+2025-08-27 20:26:13,432 - user_sync - ERROR - Error during user sync: 'dict' object is not callable
+2025-08-27 20:26:13,433 - user_sync - INFO - Sync process 1756307791 completed with result: {'status': 'error', 'message': "'dict' object is not callable"}
+2025-08-27 20:32:07,322 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\sync_service.py', reloading
+2025-08-27 20:32:08,005 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 20:32:11,547 - user_sync - INFO - Starting Flask application
+2025-08-27 20:32:11,591 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 20:32:11,598 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 20:32:58,761 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\sync_service.py', reloading
+2025-08-27 20:32:58,955 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 20:33:01,923 - user_sync - INFO - Starting Flask application
+2025-08-27 20:33:01,954 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 20:33:01,963 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 20:33:23,657 - werkzeug - INFO -  * Detected change in 'D:\\DEVSGUARD\\Python Projects\\Konnectd User Delete new\\user-sync-tool\\sync_service.py', reloading
+2025-08-27 20:33:23,857 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 20:33:42,262 - user_sync - INFO - Starting Flask application
+2025-08-27 20:33:42,348 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.110:5000
+2025-08-27 20:33:42,348 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-27 20:33:42,353 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 20:33:45,109 - user_sync - INFO - Starting Flask application
+2025-08-27 20:33:45,150 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 20:33:45,156 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 20:33:45,243 - user_sync - INFO - Starting user sync process with direct API
+2025-08-27 20:33:45,246 - werkzeug - INFO - 127.0.0.1 - - [27/Aug/2025 20:33:45] "[35m[1mPOST /sync HTTP/1.1[0m" 202 -
+2025-08-27 20:33:45,246 - user_sync - INFO - Fetching current users from database...
+2025-08-27 20:33:46,811 - user_sync - INFO - Fetched 540 users from database with locations
+2025-08-27 20:33:46,812 - user_sync - INFO - Found 540 users in database
+2025-08-27 20:33:46,813 - user_sync - INFO - Fetching all users from GHL API...
+2025-08-27 20:34:16,614 - user_sync - INFO - Starting Flask application
+2025-08-27 20:34:16,682 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.110:5000
+2025-08-27 20:34:16,684 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-27 20:34:16,688 - werkzeug - INFO -  * Restarting with stat
+2025-08-27 20:34:19,476 - user_sync - INFO - Starting Flask application
+2025-08-27 20:34:19,506 - werkzeug - WARNING -  * Debugger is active!
+2025-08-27 20:34:19,511 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-27 20:34:19,590 - user_sync - INFO - Starting user sync process with direct API
+2025-08-27 20:34:19,591 - werkzeug - INFO - 127.0.0.1 - - [27/Aug/2025 20:34:19] "[35m[1mPOST /sync HTTP/1.1[0m" 202 -
+2025-08-27 20:34:19,591 - user_sync - INFO - Fetching current users from database...
+2025-08-27 20:34:21,105 - user_sync - INFO - Fetched 540 users from database with locations
+2025-08-27 20:34:21,108 - user_sync - INFO - Found 540 users in database
+2025-08-27 20:34:21,109 - user_sync - INFO - Fetching all users from GHL API...
+2025-08-27 20:34:27,877 - user_sync - INFO - Successfully retrieved access token from MongoDB
+2025-08-27 20:34:27,878 - user_sync - INFO - Fetching all users directly from GHL
+2025-08-27 20:34:29,426 - user_sync - INFO - Successfully fetched 539 users directly from GHL
+2025-08-27 20:34:29,428 - user_sync - INFO - Found 539 users in GHL
+2025-08-27 20:34:29,429 - user_sync - INFO - Processing users from GHL...
+2025-08-27 20:35:19,005 - user_sync - INFO - Processed 50 users so far...
+2025-08-27 20:36:07,974 - user_sync - INFO - Processed 100 users so far...
+2025-08-27 20:36:55,756 - user_sync - INFO - Processed 150 users so far...
+2025-08-27 20:37:43,967 - user_sync - INFO - Processed 200 users so far...
+2025-08-27 20:38:31,592 - user_sync - INFO - Processed 250 users so far...
+2025-08-27 20:39:19,269 - user_sync - INFO - Processed 300 users so far...
+2025-08-27 20:40:06,889 - user_sync - INFO - Processed 350 users so far...
+2025-08-27 20:40:55,739 - user_sync - INFO - Processed 400 users so far...
+2025-08-27 20:41:44,783 - user_sync - INFO - Processed 450 users so far...
+2025-08-27 20:42:32,365 - user_sync - INFO - Processed 500 users so far...
+2025-08-27 20:43:09,523 - user_sync - INFO - Checking for deleted users...
+2025-08-27 20:43:09,524 - user_sync - WARNING - User i200870@nu.edu.pk not found in GHL - marking as deleted
+2025-08-27 20:43:10,241 - user_sync - WARNING - Marked user i200870@nu.edu.pk as deleted in database
+2025-08-27 20:43:16,922 - user_sync - INFO - Successfully retrieved access token from MongoDB
+2025-08-27 20:43:16,922 - user_sync - INFO - Fetching location details for ID: CWWHglksQdwc75IHsRlw
+2025-08-27 20:43:17,960 - user_sync - INFO - Successfully fetched location details: *Test Account* Business USA [Proto Group]
+2025-08-27 20:43:17,961 - user_sync - INFO - Triggering webhook for user: i200870@nu.edu.pk
+2025-08-27 20:43:19,140 - user_sync - INFO - Webhook successfully triggered for user: i200870@nu.edu.pk
+2025-08-27 20:43:19,143 - user_sync - INFO - Sync completed! Summary: {'status': 'success', 'users_processed': 539, 'webhooks_triggered': 1, 'total_database_users': 540, 'total_ghl_users': 539}
+2025-08-27 20:43:19,143 - user_sync - INFO - Sync process 1756308859 completed with result: {'status': 'success', 'users_processed': 539, 'webhooks_triggered': 1, 'total_database_users': 540, 'total_ghl_users': 539}
+2025-08-28 22:45:03,948 - user_sync - INFO - Starting Flask application
+2025-08-28 22:45:04,118 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.110:5000
+2025-08-28 22:45:04,119 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-28 22:45:04,122 - werkzeug - INFO -  * Restarting with stat
+2025-08-28 22:45:06,918 - user_sync - INFO - Starting Flask application
+2025-08-28 22:45:06,972 - werkzeug - WARNING -  * Debugger is active!
+2025-08-28 22:45:06,984 - werkzeug - INFO -  * Debugger PIN: 289-157-750
+2025-08-28 23:09:05,228 - user_sync - INFO - Starting user sync process with direct API
+2025-08-28 23:09:05,237 - werkzeug - INFO - 127.0.0.1 - - [28/Aug/2025 23:09:05] "[35m[1mPOST /sync HTTP/1.1[0m" 202 -
+2025-08-28 23:09:05,240 - user_sync - INFO - Fetching current users from database...
+2025-08-28 23:09:06,936 - user_sync - INFO - Fetched 551 users from database with locations
+2025-08-28 23:09:06,949 - user_sync - INFO - Found 551 users in database
+2025-08-28 23:09:06,949 - user_sync - INFO - Fetching all users from GHL API...
+2025-08-28 23:09:15,524 - user_sync - INFO - Successfully retrieved access token from MongoDB
+2025-08-28 23:09:15,524 - user_sync - INFO - Fetching all users directly from GHL
+2025-08-28 23:09:17,258 - user_sync - INFO - Successfully fetched 553 users directly from GHL
+2025-08-28 23:09:17,264 - user_sync - INFO - Found 553 users in GHL
+2025-08-28 23:09:17,265 - user_sync - INFO - Processing users from GHL...
+2025-08-28 23:10:12,150 - user_sync - INFO - Processed 50 users so far...
+2025-08-28 23:11:04,870 - user_sync - INFO - Processed 100 users so far...
+2025-08-28 23:11:55,602 - user_sync - INFO - Added new user gabriel@su.loans to database
+2025-08-28 23:11:56,901 - user_sync - INFO - Processed 150 users so far...
+2025-08-28 23:12:49,184 - user_sync - INFO - Processed 200 users so far...
+2025-08-28 23:13:41,423 - user_sync - INFO - Processed 250 users so far...
+2025-08-28 23:14:33,355 - user_sync - INFO - Processed 300 users so far...
+2025-08-28 23:15:25,137 - user_sync - INFO - Added new user michaeldavisbroker@gmail.com to database
+2025-08-28 23:15:25,399 - user_sync - INFO - Processed 350 users so far...
+2025-08-28 23:15:27,243 - user_sync - INFO - Added new user michaelm@mtgpros.com to database
+2025-08-28 23:16:17,895 - user_sync - INFO - Processed 400 users so far...
+2025-08-28 23:17:09,901 - user_sync - INFO - Processed 450 users so far...
+2025-08-28 23:18:01,838 - user_sync - INFO - Processed 500 users so far...
+2025-08-28 23:18:53,693 - user_sync - INFO - Processed 550 users so far...
+2025-08-28 23:18:56,857 - user_sync - INFO - Checking for deleted users...
+2025-08-28 23:18:56,858 - user_sync - INFO - Sync completed! Summary: {'status': 'success', 'users_processed': 553, 'webhooks_triggered': 0, 'total_database_users': 551, 'total_ghl_users': 553}
+2025-08-28 23:18:56,862 - user_sync - INFO - Sync process 1756404545 completed with result: {'status': 'success', 'users_processed': 553, 'webhooks_triggered': 0, 'total_database_users': 551, 'total_ghl_users': 553}

@@ -1,35 +1,57 @@
 import psycopg2
 from config import DB_CONFIG
 import logging
+import psycopg2.pool
 
 logger = logging.getLogger('user_sync')
 
+# Create connection pool
+connection_pool = psycopg2.pool.SimpleConnectionPool(
+    minconn=1,
+    maxconn=20,
+    **DB_CONFIG
+)
+
 def get_db_connection():
     try:
-        conn = psycopg2.connect(**DB_CONFIG)
-        return conn
+        return connection_pool.getconn()
     except Exception as e:
         logger.error(f"Database connection error: {e}")
         return None
+def return_db_connection(conn):
+    if conn:
+        connection_pool.putconn(conn)    
 
 def get_all_users():
-    """Get all users from database"""
+    """Get all users from database with their locations"""
     conn = get_db_connection()
+    users = {}
     if conn:
         try:
             with conn.cursor() as cur:
-                cur.execute("SELECT ghl_user_id, email, name, deleted FROM public.users;")
-                users = cur.fetchall()
-                # Return as dict: ghl_user_id -> {email, name, deleted}
-                return {user[0]: {"email": user[1], "name": user[2], "deleted": user[3]} for user in users}
+                cur.execute("""
+                    SELECT ghl_user_id, email, name, first_name, last_name, phone, deleted, 
+                           last_seen_in_locations 
+                    FROM public.users;
+                """)
+                for row in cur.fetchall():
+                    users[row[0]] = {
+                        'email': row[1],
+                        'name': row[2],
+                        'first_name': row[3],
+                        'last_name': row[4],
+                        'phone': row[5],
+                        'deleted': row[6],
+                        'locations': row[7]  # This is the array of location IDs
+                    }
+            logger.info(f"Fetched {len(users)} users from database with locations")
         except Exception as e:
             logger.error(f"Error fetching users: {e}")
-            return {}
         finally:
             conn.close()
-    return {}
+    return users
 
-def update_user(ghl_user_id, email, name, first_name, last_name, phone, deleted, location_id):
+def update_user(ghl_user_id, email, name, first_name, last_name, phone, deleted, location_id=None):
     """Update or insert a user record"""
     conn = get_db_connection()
     if conn:
@@ -41,33 +63,52 @@ def update_user(ghl_user_id, email, name, first_name, last_name, phone, deleted,
                 
                 if exists:
                     # Update existing user
-                    cur.execute(
-                        """UPDATE public.users 
-                        SET email = %s, name = %s, first_name = %s, last_name = %s, 
-                            phone = %s, deleted = %s, 
-                            last_seen_in_locations = array_append(last_seen_in_locations, %s),
-                            updated_at = CURRENT_TIMESTAMP
-                        WHERE ghl_user_id = %s;""",
-                        (email, name, first_name, last_name, phone, deleted, location_id, ghl_user_id)
-                    )
+                    if location_id:
+                        cur.execute(
+                            """UPDATE public.users 
+                            SET email = %s, name = %s, first_name = %s, last_name = %s, 
+                                phone = %s, deleted = %s, 
+                                last_seen_in_locations = array_append(last_seen_in_locations, %s),
+                                updated_at = CURRENT_TIMESTAMP
+                            WHERE ghl_user_id = %s;""",
+                            (email, name, first_name, last_name, phone, deleted, location_id, ghl_user_id)
+                        )
+                    else:
+                        cur.execute(
+                            """UPDATE public.users 
+                            SET email = %s, name = %s, first_name = %s, last_name = %s, 
+                                phone = %s, deleted = %s, 
+                                updated_at = CURRENT_TIMESTAMP
+                            WHERE ghl_user_id = %s;""",
+                            (email, name, first_name, last_name, phone, deleted, ghl_user_id)
+                        )
+                    logger.debug(f"Updated user {email} in database")
                 else:
                     # Insert new user
-                    cur.execute(
-                        """INSERT INTO public.users 
-                        (ghl_user_id, email, name, first_name, last_name, phone, deleted, last_seen_in_locations) 
-                        VALUES (%s, %s, %s, %s, %s, %s, %s, ARRAY[%s]);""",
-                        (ghl_user_id, email, name, first_name, last_name, phone, deleted, location_id)
-                    )
+                    if location_id:
+                        cur.execute(
+                            """INSERT INTO public.users 
+                            (ghl_user_id, email, name, first_name, last_name, phone, deleted, last_seen_in_locations) 
+                            VALUES (%s, %s, %s, %s, %s, %s, %s, ARRAY[%s]);""",
+                            (ghl_user_id, email, name, first_name, last_name, phone, deleted, location_id)
+                        )
+                    else:
+                        cur.execute(
+                            """INSERT INTO public.users 
+                            (ghl_user_id, email, name, first_name, last_name, phone, deleted) 
+                            VALUES (%s, %s, %s, %s, %s, %s, %s);""",
+                            (ghl_user_id, email, name, first_name, last_name, phone, deleted)
+                        )
+                    logger.info(f"Added new user {email} to database")
                 
                 conn.commit()
-                logger.debug(f"Updated user {email} in database")
                 return True
         except Exception as e:
             logger.error(f"Error updating user {email}: {e}")
             conn.rollback()
             return False
         finally:
-            conn.close()
+            return_db_connection(conn)  # RETURN TO POOL INSTEAD OF CLOSING
     return False
 
 def mark_user_deleted(ghl_user_id):
@@ -77,11 +118,12 @@ def mark_user_deleted(ghl_user_id):
         try:
             with conn.cursor() as cur:
                 cur.execute(
-                    "UPDATE public.users SET deleted = TRUE, updated_at = CURRENT_TIMESTAMP WHERE ghl_user_id = %s;",
+                    "UPDATE public.users SET deleted = TRUE, updated_at = CURRENT_TIMESTAMP WHERE ghl_user_id = %s RETURNING email;",
                     (ghl_user_id,)
                 )
+                email = cur.fetchone()[0]
                 conn.commit()
-                logger.info(f"Marked user {ghl_user_id} as deleted in database")
+                logger.warning(f"Marked user {email} as deleted in database")
                 return True
         except Exception as e:
             logger.error(f"Error marking user {ghl_user_id} as deleted: {e}")
